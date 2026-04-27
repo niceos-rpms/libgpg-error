@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libgpg-error",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.55-1",
+        "old": "1.55-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libgpg-error",
+        "old": "libgpg-error"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.55",
+        "old": "1.55"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libgpg-error-1.55.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "74666b049252a791bc41f530704f46540972d9a093e1465d8bed7d698b9bc558",
+      "exists_in_core": true,
+      "new_sha256": "74666b049252a791bc41f530704f46540972d9a093e1465d8bed7d698b9bc558",
+      "old_lock_sha256": "74666b049252a791bc41f530704f46540972d9a093e1465d8bed7d698b9bc558"
+    },
+    "spec_file": "libgpg-error.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libgpg-error",
+  "run_id": "20260427T175349Z"
+}

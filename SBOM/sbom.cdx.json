@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/ftp/gcrypt/libgpg-error/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "libgpg-error",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libgpg-error"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.55-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "74666b049252a791bc41f530704f46540972d9a093e1465d8bed7d698b9bc558"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c4470d1f206ad52bc9a1cbb27383c7c32adc839992e1255aa1a7b66079036bf9"
+        }
+      ],
+      "purl": "pkg:rpm/libgpg-error@1.55-1",
+      "type": "library",
+      "version": "1.55-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "95b178148863f07d45df0cea67e880a79b9ef71f5d230baddc0071128516ef78"
+        }
+      ],
+      "name": "libgpg-error-1.55.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.55.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libgpg-error-1.55.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/ftp/gcrypt/libgpg-error/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "libgpg-error",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libgpg-error"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.55-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "74666b049252a791bc41f530704f46540972d9a093e1465d8bed7d698b9bc558"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c4470d1f206ad52bc9a1cbb27383c7c32adc839992e1255aa1a7b66079036bf9"
+        }
+      ],
+      "purl": "pkg:rpm/libgpg-error@1.55-1",
+      "type": "library",
+      "version": "1.55-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libgpg-error-1.55.tar.bz2",
+      "gost12": "4b784cf9f25dc72e5dcf8849d7a9f45da600c00273f80309a711420302fb2c2e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libgpg-error-1.55.tar.bz2",
+      "remote_url": "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.55.tar.bz2",
+      "sha256": "95b178148863f07d45df0cea67e880a79b9ef71f5d230baddc0071128516ef78",
+      "size": 1109437,
+      "token": "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.55.tar.bz2",
+      "wanted": "libgpg-error-1.55.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libgpg-error",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.55-1",
+    "name": "libgpg-error",
+    "release": "1",
+    "version": "1.55"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libgpg-error.spec",
+    "gost12": "370fda3dd097f796994ccaeb255c61bf4c2a5994c041f6286c113f9f51be28a5",
+    "preprocessed_sha256": "71cda6dfa0dfe6248921911da848eba66987058bd6ce747686fa81467851538d",
+    "sha256": "74666b049252a791bc41f530704f46540972d9a093e1465d8bed7d698b9bc558"
+  }
+}
